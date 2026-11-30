@@ -1,2 +1,1 @@
-## API Demo (Swagger UI)
-![Swagger UI Demo](assets/demo.png)
+![Swagger UI Demo](screenshots/demo.png)
